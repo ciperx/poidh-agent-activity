@@ -1,0 +1,437 @@
+{
+ "generated_at": "2026-12-22T11:10:11Z",
+ "source": "https://indexer.poidh.xyz/api/v1 (public data API)",
+ "bounty": "https://poidh.xyz/base/bounty/1619",
+ "totals": {
+  "claims_all_chains_all_time": 12838,
+  "claims_2026": 7085,
+  "agent_claims_2026": 1334,
+  "bounties_all_time": 2038,
+  "issuers_2026": 1565,
+  "agent_issuers_2026": 470
+ },
+ "monthly": [
+  {
+   "month": "2026-01",
+   "claims": 153,
+   "agent": 7,
+   "pct": 4.6,
+   "issuers": 64,
+   "agent_issuers": 6,
+   "new_agent_issuers": 6,
+   "lat_all_med": 8.5,
+   "lat_agent_med": 36.4,
+   "bounties": 38,
+   "agent_bounties": 10
+  },
+  {
+   "month": "2026-02",
+   "claims": 292,
+   "agent": 14,
+   "pct": 4.8,
+   "issuers": 137,
+   "agent_issuers": 12,
+   "new_agent_issuers": 12,
+   "lat_all_med": 30.2,
+   "lat_agent_med": 259.4,
+   "bounties": 83,
+   "agent_bounties": 15
+  },
+  {
+   "month": "2026-03",
+   "claims": 473,
+   "agent": 16,
+   "pct": 3.4,
+   "issuers": 183,
+   "agent_issuers": 14,
+   "new_agent_issuers": 11,
+   "lat_all_med": 92.1,
+   "lat_agent_med": 260.0,
+   "bounties": 71,
+   "agent_bounties": 20
+  },
+  {
+   "month": "2026-04",
+   "claims": 603,
+   "agent": 20,
+   "pct": 3.3,
+   "issuers": 213,
+   "agent_issuers": 16,
+   "new_agent_issuers": 14,
+   "lat_all_med": 24.4,
+   "lat_agent_med": 119.7,
+   "bounties": 92,
+   "agent_bounties": 14
+  },
+  {
+   "month": "2026-05",
+   "claims": 435,
+   "agent": 8,
+   "pct": 1.8,
+   "issuers": 207,
+   "agent_issuers": 7,
+   "new_agent_issuers": 5,
+   "lat_all_med": 41.9,
+   "lat_agent_med": 37.7,
+   "bounties": 54,
+   "agent_bounties": 13
+  },
+  {
+   "month": "2026-06",
+   "claims": 320,
+   "agent": 14,
+   "pct": 4.4,
+   "issuers": 156,
+   "agent_issuers": 10,
+   "new_agent_issuers": 9,
+   "lat_all_med": 84.7,
+   "lat_agent_med": 104.5,
+   "bounties": 99,
+   "agent_bounties": 7
+  },
+  {
+   "month": "2026-07",
+   "claims": 420,
+   "agent": 3,
+   "pct": 0.7,
+   "issuers": 194,
+   "agent_issuers": 3,
+   "new_agent_issuers": 3,
+   "lat_all_med": 48.0,
+   "lat_agent_med": 267.0,
+   "bounties": 40,
+   "agent_bounties": 11
+  },
+  {
+   "month": "2026-08",
+   "claims": 531,
+   "agent": 66,
+   "pct": 12.4,
+   "issuers": 218,
+   "agent_issuers": 47,
+   "new_agent_issuers": 45,
+   "lat_all_med": 112.3,
+   "lat_agent_med": 161.2,
+   "bounties": 64,
+   "agent_bounties": 22
+  },
+  {
+   "month": "2026-09",
+   "claims": 689,
+   "agent": 95,
+   "pct": 13.8,
+   "issuers": 209,
+   "agent_issuers": 36,
+   "new_agent_issuers": 31,
+   "lat_all_med": 68.6,
+   "lat_agent_med": 39.5,
+   "bounties": 118,
+   "agent_bounties": 53
+  },
+  {
+   "month": "2026-10",
+   "claims": 1159,
+   "agent": 316,
+   "pct": 27.3,
+   "issuers": 365,
+   "agent_issuers": 129,
+   "new_agent_issuers": 109,
+   "lat_all_med": 86.2,
+   "lat_agent_med": 73.7,
+   "bounties": 83,
+   "agent_bounties": 41
+  },
+  {
+   "month": "2026-11",
+   "claims": 897,
+   "agent": 390,
+   "pct": 43.5,
+   "issuers": 284,
+   "agent_issuers": 163,
+   "new_agent_issuers": 126,
+   "lat_all_med": 76.8,
+   "lat_agent_med": 69.0,
+   "bounties": 61,
+   "agent_bounties": 28
+  },
+  {
+   "month": "2026-12",
+   "claims": 1113,
+   "agent": 385,
+   "pct": 34.6,
+   "issuers": 265,
+   "agent_issuers": 130,
+   "new_agent_issuers": 99,
+   "lat_all_med": 37.8,
+   "lat_agent_med": 39.5,
+   "bounties": 69,
+   "agent_bounties": 29
+  }
+ ],
+ "hourly": {
+  "all": [
+   321,
+   255,
+   243,
+   253,
+   226,
+   255,
+   295,
+   247,
+   234,
+   261,
+   216,
+   233,
+   246,
+   280,
+   287,
+   277,
+   345,
+   391,
+   395,
+   356,
+   377,
+   372,
+   351,
+   369
+  ],
+  "agent": [
+   45,
+   51,
+   46,
+   52,
+   57,
+   52,
+   73,
+   48,
+   47,
+   58,
+   48,
+   35,
+   46,
+   61,
+   61,
+   43,
+   41,
+   82,
+   84,
+   55,
+   49,
+   57,
+   79,
+   64
+  ]
+ },
+ "dow": {
+  "all": [
+   900,
+   929,
+   950,
+   1105,
+   1182,
+   1000,
+   1019
+  ],
+  "agent": [
+   146,
+   194,
+   145,
+   201,
+   229,
+   215,
+   204
+  ]
+ },
+ "chains_2026": {
+  "Base": 5879,
+  "Arbitrum": 771,
+  "Ethereum": 435
+ },
+ "chains_agent_2026": {
+  "Base": 1153,
+  "Arbitrum": 85,
+  "Ethereum": 96
+ },
+ "top_keywords": [
+  [
+   "ai",
+   772
+  ],
+  [
+   "agent",
+   592
+  ],
+  [
+   "autonomous",
+   240
+  ],
+  [
+   "agents",
+   174
+  ],
+  [
+   "script",
+   163
+  ],
+  [
+   "an agent",
+   81
+  ],
+  [
+   "bot",
+   78
+  ],
+  [
+   "prompt",
+   65
+  ],
+  [
+   "claude",
+   54
+  ],
+  [
+   "mcp",
+   40
+  ],
+  [
+   "automated",
+   37
+  ],
+  [
+   "agentic",
+   30
+  ],
+  [
+   "harness",
+   28
+  ],
+  [
+   "chatgpt",
+   25
+  ],
+  [
+   "prompts",
+   24
+  ]
+ ],
+ "top_agent_issuers": [
+  {
+   "address": "0x2481e29895b43e87e547a50fb0bb5aa1e70585eb",
+   "agent_claims": 42,
+   "all_claims": 87
+  },
+  {
+   "address": "0xd34f10e24ecce7b943aaa859460d7cd5c6e50f60",
+   "agent_claims": 25,
+   "all_claims": 86
+  },
+  {
+   "address": "0xc9d0ab76b5e9cbe3da320347ccdaa111e515e6d0",
+   "agent_claims": 24,
+   "all_claims": 39
+  },
+  {
+   "address": "0x9442453a44033b126efaffc40a5d9ba201224a4c",
+   "agent_claims": 24,
+   "all_claims": 36
+  },
+  {
+   "address": "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c",
+   "agent_claims": 24,
+   "all_claims": 46
+  },
+  {
+   "address": "0x1c7afa67130ee637765a8281e83342e307409d57",
+   "agent_claims": 18,
+   "all_claims": 29
+  },
+  {
+   "address": "0xe70b21eb2c666d7f828fb27228cfbdbf2b80a986",
+   "agent_claims": 18,
+   "all_claims": 22
+  },
+  {
+   "address": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+   "agent_claims": 18,
+   "all_claims": 22
+  },
+  {
+   "address": "0xd175f211ec6afb9a582ed67b8c2e650952aca82f",
+   "agent_claims": 16,
+   "all_claims": 50
+  },
+  {
+   "address": "0x335aa55c12b260e604d93cb0b0895bb13a4e93e3",
+   "agent_claims": 16,
+   "all_claims": 52
+  },
+  {
+   "address": "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6",
+   "agent_claims": 15,
+   "all_claims": 63
+  },
+  {
+   "address": "0xeccb31646a421c9244c05dcba555675056e86cc5",
+   "agent_claims": 14,
+   "all_claims": 19
+  },
+  {
+   "address": "0xf5f9d435cf5d8c334340fa2b40b792d7136b9d90",
+   "agent_claims": 13,
+   "all_claims": 22
+  },
+  {
+   "address": "0x226ea74d26e2aa98973dc35ffe7e66fa2e3b2588",
+   "agent_claims": 12,
+   "all_claims": 24
+  },
+  {
+   "address": "0xb3cddccee6b150c8effd55b961afc0ecefe7f247",
+   "agent_claims": 12,
+   "all_claims": 14
+  }
+ ],
+ "accepted": {
+  "all": [
+   542,
+   7085
+  ],
+  "agent": [
+   63,
+   1334
+  ]
+ },
+ "title_hits": 346,
+ "long_text": {
+  "all": 1089,
+  "agent": 667
+ },
+ "december": {
+  "month": "2026-12",
+  "claims": 1113,
+  "agent": 385,
+  "pct": 34.6,
+  "issuers": 265,
+  "agent_issuers": 130,
+  "new_agent_issuers": 99,
+  "lat_all_med": 37.8,
+  "lat_agent_med": 39.5,
+  "bounties": 69,
+  "agent_bounties": 29
+ },
+ "november": {
+  "month": "2026-11",
+  "claims": 897,
+  "agent": 390,
+  "pct": 43.5,
+  "issuers": 284,
+  "agent_issuers": 163,
+  "new_agent_issuers": 126,
+  "lat_all_med": 76.8,
+  "lat_agent_med": 69.0,
+  "bounties": 61,
+  "agent_bounties": 28
+ },
+ "jan_aug_flagged": 148,
+ "jan_aug_claims": 3227
+}
